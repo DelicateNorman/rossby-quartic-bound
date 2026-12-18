@@ -1,0 +1,12 @@
+PASS sharp degrees 4 1
+reject None no divergence of a/b^4
+reject both forbidden identically zero component
+reject unit unit or seed invalid
+reject D positive nonsquare D required
+reject seed identity failed
+reject a identity failed
+reject x identity failed
+reject x identity failed
+reject x identity failed
+reject b integer required
+reject y degree outside checker
